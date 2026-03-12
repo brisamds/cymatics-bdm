@@ -1,0 +1,25 @@
+# Audios
+*.wav
+*.mp3
+*.mp4
+
+# Datasets crudos
+fold1/
+fold2/
+fold3/
+fold4/
+fold5/
+fold6/
+fold7/
+fold8/
+fold9/
+fold10/
+ESC-50-master/audio/
+freesound_audio/
+
+# Python
+__pycache__/
+*.pyc
+
+# Variables de entorno
+.env
